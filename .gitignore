@@ -8,3 +8,4 @@ __pycache__/
 make_og.py
 deploy.sh
 README_workspace.md
+live_verify.py
