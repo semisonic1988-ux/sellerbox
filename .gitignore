@@ -6,3 +6,5 @@ src/
 _t.py
 __pycache__/
 make_og.py
+deploy.sh
+README_workspace.md
