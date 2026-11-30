@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0E6A4E">
+<title>개인정보처리방침 · 셀러박스 SellerBox</title>
+<meta name="description" content="셀러박스 매물 접수 폼으로 받는 개인정보의 항목, 이용 목적, 보유 기간, 게시로 공개되는 정보와 이용자의 권리를 안내합니다.">
+<link rel="canonical" href="https://semisonic1988-ux.github.io/sellerbox/privacy.html">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='8' fill='%230E6A4E'/%3E%3Cpath d='M15 6.9 22.6 11v8.1L15 23.2 7.4 19.1V11L15 6.9Z' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linejoin='round'/%3E%3Cpath d='M7.7 11.1 15 15.1l7.3-4M15 15.1v7.7' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+  @font-face{font-family:"Pretendard";font-weight:400;font-style:normal;font-display:swap;src:url("fonts/pretendard-400.woff2") format("woff2");}
+  @font-face{font-family:"Pretendard";font-weight:500;font-style:normal;font-display:swap;src:url("fonts/pretendard-500.woff2") format("woff2");}
+  @font-face{font-family:"Pretendard";font-weight:700;font-style:normal;font-display:swap;src:url("fonts/pretendard-700.woff2") format("woff2");}
+  @font-face{font-family:"Pretendard";font-weight:800;font-style:normal;font-display:swap;src:url("fonts/pretendard-800.woff2") format("woff2");}
+  :root{
+    --ink:#101C18; --ink2:#2E3C36; --muted:#6B7871; --faint:#9AA69F;
+    --line:#E3E3D8; --paper:#FAF8F2; --card:#fff; --green:#0E6A4E; --green-d:#0A5540; --mint:#E8F2EC;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+    font-size:15px; line-height:1.68; letter-spacing:-.011em; word-break:keep-all;
+  }
+  a{color:var(--green); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .top{position:sticky; top:0; z-index:50; background:rgba(250,248,242,.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--line)}
+  .top-inner{width:min(860px,100% - 40px); margin:0 auto; height:60px; display:flex; align-items:center; gap:10px}
+  .brand{display:flex; align-items:center; gap:9px; color:var(--ink); font-weight:800; font-size:18px; letter-spacing:-.04em}
+  .brand svg{width:28px; height:28px; flex:none}
+  .brand-tag{font-size:9.5px; font-weight:800; letter-spacing:.12em; color:var(--green); background:var(--mint); border-radius:4px; padding:2px 5px}
+  .top-nav{margin-left:auto; display:flex; gap:2px; flex-wrap:wrap}
+  .top-nav a{color:var(--ink2); font-size:13px; font-weight:600; padding:7px 10px; border-radius:8px}
+  .top-nav a:hover{background:#EFEDE2; text-decoration:none}
+  .top-nav a[aria-current="page"]{background:var(--mint); color:var(--green); font-weight:700}
+  .doc{width:min(860px,100% - 40px); margin:26px auto 56px}
+  .crumbs{font-size:12.5px; color:var(--faint); margin-bottom:10px}
+  .crumbs a{color:var(--faint)}
+  h1{margin:0 0 8px; font-size:clamp(22px,3.4vw,28px); letter-spacing:-.035em; line-height:1.32}
+  .lead{margin:0; font-size:14px; color:var(--ink2); max-width:64ch}
+  .meta{margin:8px 0 0; font-size:12px; color:var(--faint)}
+  .toc{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 18px; margin:18px 0 16px}
+  .toc b{display:block; font-size:11.5px; color:var(--faint); letter-spacing:.04em; margin-bottom:6px}
+  .toc ol{margin:0; padding-left:18px; columns:2; column-gap:26px; font-size:13px}
+  .toc li{margin:2px 0}
+  .body{background:var(--card); border:1px solid var(--line); border-radius:18px; padding:26px 28px 30px}
+  .body section + section{margin-top:26px; padding-top:24px; border-top:1px solid var(--line)}
+  .body h2{margin:0 0 10px; font-size:16.5px; letter-spacing:-.025em; scroll-margin-top:76px}
+  .body p{margin:0 0 10px; font-size:14px; color:var(--ink2); line-height:1.8}
+  .body ul{margin:0 0 10px; padding-left:19px; font-size:14px; color:var(--ink2); line-height:1.8}
+  .body li{margin:3px 0}
+  .body b{color:var(--ink)}
+  .body table{width:100%; border-collapse:collapse; margin:8px 0 12px; font-size:13px}
+  .body th,.body td{border:1px solid var(--line); padding:9px 11px; text-align:left; vertical-align:top}
+  .body thead th{background:#F6F4EC; font-weight:700}
+  .body tbody th{background:#FBFAF5; font-weight:700; width:26%; white-space:nowrap}
+  .box{background:#F3F8F4; border:1px solid #D8E7DE; border-radius:12px; padding:13px 16px; margin:12px 0}
+  .box p{margin:0; font-size:13.5px; color:#2C4A3E}
+  .doc-cta{display:flex; gap:10px; flex-wrap:wrap; margin-top:22px}
+  .btn{display:inline-flex; align-items:center; justify-content:center; height:44px; padding:0 18px; border-radius:10px; font-size:14px; font-weight:700; border:1px solid transparent}
+  .btn-green{background:var(--green); color:#fff}
+  .btn-green:hover{background:var(--green-d); text-decoration:none}
+  .btn-line{background:#fff; color:var(--ink); border-color:var(--line)}
+  .btn-line:hover{text-decoration:none; border-color:#CFCFC0}
+  footer{border-top:1px solid var(--line); background:#F6F4EC}
+  .foot{width:min(860px,100% - 40px); margin:0 auto; padding:22px 0 30px; font-size:12.5px; color:var(--muted); line-height:1.75}
+  .foot a{color:var(--muted); text-decoration:underline; text-underline-offset:2px}
+  .foot .links{display:flex; gap:14px; flex-wrap:wrap; margin-bottom:8px}
+  .foot .links a{text-decoration:none; color:var(--ink2); font-weight:600}
+  @media (max-width:640px){
+    .toc ol{columns:1}
+    .body{padding:20px 18px 24px; border-radius:14px}
+    .body tbody th{width:34%; white-space:normal}
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#0E6A4E"/><path d="M15 6.9 22.6 11v8.1L15 23.2 7.4 19.1V11L15 6.9Z" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/><path d="M7.7 11.1 15 15.1l7.3-4M15 15.1v7.7" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      셀러박스
+      <span class="brand-tag">BETA</span>
+    </a>
+    <nav class="top-nav" aria-label="문서 메뉴">
+      <a href="index.html">매물 보기</a>
+      <a href="guide.html">이용안내</a>
+      <a href="privacy.html" aria-current="page">개인정보처리방침</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc">
+  <p class="crumbs"><a href="index.html">셀러박스</a> · 개인정보처리방침</p>
+  <h1>개인정보처리방침</h1>
+  <p class="lead">셀러박스는 매물을 접수해 주신 셀러의 정보를 매물 확인·연락·게시 목적으로만 최소한으로 받고, 그 내용을 이 페이지에 밝힙니다.</p>
+  <p class="meta">시행일 2026년 11월 30일 · 운영 셀러박스(SellerBox)</p>
+
+  <nav class="toc" aria-label="목차">
+    <b>목차</b>
+    <ol>
+      <li><a href="#s1">받는 정보</a></li>
+      <li><a href="#s2">이용 목적</a></li>
+      <li><a href="#s3">보유 및 파기</a></li>
+      <li><a href="#s4">매물 게시로 공개되는 정보</a></li>
+      <li><a href="#s5">제3자 제공</a></li>
+      <li><a href="#s6">처리 위탁과 이용 도구</a></li>
+      <li><a href="#s7">이용자의 권리</a></li>
+      <li><a href="#s8">쿠키와 접속 기록</a></li>
+      <li><a href="#s9">아동의 개인정보</a></li>
+      <li><a href="#s10">방침의 변경</a></li>
+    </ol>
+  </nav>
+
+  <article class="body">
+    <div class="box">
+      <p><b>요약</b> — 매물 접수 폼으로 상호·연락처·매물 정보·사진을 받습니다. 확인·연락·게시 목적으로만 쓰고, 게시할 때 연락처는 공개하지 않습니다. 원하시면 언제든 삭제를 요청하실 수 있습니다.</p>
+    </div>
+
+    <section>
+      <h2 id="s1">1. 받는 정보</h2>
+      <p>매물 접수 폼(네이버 폼)으로 아래 정보를 받습니다.</p>
+      <table>
+        <thead><tr><th>구분</th><th>항목</th><th>필수</th></tr></thead>
+        <tbody>
+          <tr><th>매물 정보</th><td>상품·집기명, 카테고리, 수량, 희망 일괄 처분가, 지역(시·구), 상태, 상세 설명, 실물 사진(최대 5장)</td><td>필수</td></tr>
+          <tr><th>연락 정보</th><td>휴대폰 번호 또는 카카오톡 오픈채팅 링크</td><td>필수</td></tr>
+          <tr><th>표시 이름</th><td>상호·활동명 (매물에 표시할 이름)</td><td>선택</td></tr>
+          <tr><th>참여 확인</th><td>접수 폼이 네이버 로그인을 요구하므로, 참여 시 네이버 계정의 아이디·이름이 함께 확인됩니다.</td><td>—</td></tr>
+        </tbody>
+      </table>
+      <p>그 밖에 문의 메일을 보내시면 메일 주소와 메일 내용이 남습니다. 신분증·계좌 비밀번호·카드 정보 같은 민감한 정보는 보내지 마세요.</p>
+    </section>
+
+    <section>
+      <h2 id="s2">2. 이용 목적</h2>
+      <ul>
+        <li>접수한 매물의 확인과 조건 상담, 연락</li>
+        <li>동의를 받은 매물의 사이트 게시와 게시 내용 관리</li>
+        <li>셀러와 셀러 사이의 거래 연결(문의 전달)</li>
+        <li>허위·중복 매물 확인, 분쟁 대응, 문의 응대</li>
+      </ul>
+      <p>이 목적과 무관한 광고 발송이나 판매에 정보를 쓰지 않습니다.</p>
+    </section>
+
+    <section>
+      <h2 id="s3">3. 보유 및 파기</h2>
+      <table>
+        <tbody>
+          <tr><th>접수 정보</th><td>매물 게시가 끝난 뒤 3개월 보관 후 파기 (거래 분쟁 대응)</td></tr>
+          <tr><th>게시하지 않은 접수</th><td>접수일로부터 3개월 보관 후 파기</td></tr>
+          <tr><th>문의 메일</th><td>처리 완료 후 1년</td></tr>
+        </tbody>
+      </table>
+      <p>보관 기간이 지나거나 삭제를 요청하시면 지체 없이 파기합니다. 전자 파일은 복구할 수 없는 방식으로 삭제합니다.</p>
+    </section>
+
+    <section>
+      <h2 id="s4">4. 매물 게시로 공개되는 정보</h2>
+      <p>매물로 게시하기로 하면 아래 정보가 사이트에 공개됩니다.</p>
+      <ul>
+        <li>상호·활동명(있다면), 지역(시·구), 품목·수량·희망가·상태, 매물 사진, 상세 설명</li>
+      </ul>
+      <p><b>휴대폰 번호와 카카오톡 오픈채팅 링크는 게시하지 않습니다.</b> 문의는 사이트의 문의 폼을 거쳐 전달되며, 셀러가 답할 때 직접 연락처를 알려줄 수 있습니다. 게시 중단을 원하시면 메일로 알려 주세요.</p>
+      <p>매물 사진에 얼굴, 명함, 차량 번호, 주소가 함께 찍히지 않도록 확인해 주세요. 게시 후에도 원하시면 사진을 바꾸거나 내릴 수 있습니다.</p>
+    </section>
+
+    <section>
+      <h2 id="s5">5. 제3자 제공</h2>
+      <p>이용자의 동의 없이 개인정보를 제3자에게 제공하지 않습니다. 다만 거래 문의가 오면 셀러에게 매물 정보와 문의 내용을 전달하며, 이는 거래 연결을 위한 처리입니다. 법령에 따라 요구되는 경우에는 그 범위에서 제공할 수 있습니다.</p>
+    </section>
+
+    <section>
+      <h2 id="s6">6. 처리 위탁과 이용 도구</h2>
+      <table>
+        <thead><tr><th>도구</th><th>맡은 일</th></tr></thead>
+        <tbody>
+          <tr><th>네이버 폼 (네이버 주식회사)</th><td>매물 접수 폼 운영과 응답·사진 보관</td></tr>
+          <tr><th>GitHub Pages (GitHub, Inc.)</th><td>사이트 호스팅</td></tr>
+          <tr><th>이메일 (Gmail)</th><td>문의·안내 메일 주고받기</td></tr>
+        </tbody>
+      </table>
+      <p>각 도구의 자체 개인정보 처리에는 해당 사업자의 방침이 함께 적용됩니다.</p>
+    </section>
+
+    <section>
+      <h2 id="s7">7. 이용자의 권리</h2>
+      <p>언제든지 아래 요청을 하실 수 있고, 본인 확인 후 처리합니다.</p>
+      <ul>
+        <li>접수한 정보의 열람, 정정, 삭제</li>
+        <li>매물 게시의 중단과 게시 내용(사진·설명)의 변경</li>
+        <li>처리 정지와 동의 철회 (철회 시 매물 확인·게시는 중단됩니다)</li>
+      </ul>
+      <p>요청처: <a href="mailto:quicko888@gmail.com">quicko888@gmail.com</a></p>
+      <p>권리 침해에 대한 구제는 개인정보보호위원회(<a href="https://www.pipc.go.kr/" target="_blank" rel="noopener nofollow">pipc.go.kr</a>), 한국인터넷진흥원 개인정보침해신고센터(<a href="https://privacy.kisa.or.kr/" target="_blank" rel="noopener nofollow">privacy.kisa.or.kr</a>)를 통해서도 안내받으실 수 있습니다.</p>
+    </section>
+
+    <section>
+      <h2 id="s8">8. 쿠키와 접속 기록</h2>
+      <p>사이트는 회원가입이 없고, 쿠키를 이용한 광고나 이용자 추적을 하지 않습니다. 다만 호스팅 사업자(GitHub)가 서비스 운영을 위해 접속 IP·브라우저 정보 같은 접속 기록을 남길 수 있고, 매물 접수는 네이버 폼에서 이루어져 네이버의 쿠키 정책이 적용됩니다.</p>
+    </section>
+
+    <section>
+      <h2 id="s9">9. 아동의 개인정보</h2>
+      <p>셀러박스는 사업자·셀러를 대상으로 하며 만 14세 미만 아동의 개인정보를 수집하지 않습니다. 아동의 정보가 접수된 사실을 알게 되면 바로 삭제합니다.</p>
+    </section>
+
+    <section>
+      <h2 id="s10">10. 방침의 변경</h2>
+      <p>이 방침이 바뀌면 변경 내용과 시행일을 이 페이지에 게시합니다. 중요한 변경은 시행 7일 전에 알립니다.</p>
+      <p><b>공고일 및 시행일:</b> 2026년 11월 30일</p>
+    </section>
+  </article>
+
+  <div class="doc-cta">
+    <a class="btn btn-green" href="index.html">매물 보기</a>
+    <a class="btn btn-line" href="guide.html">이용안내</a>
+  </div>
+</main>
+
+<footer>
+  <div class="foot">
+    <div class="links">
+      <a href="index.html">매물 보기</a>
+      <a href="guide.html">이용안내</a>
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="mailto:quicko888@gmail.com">문의하기</a>
+    </div>
+    셀러박스(SellerBox) · 1인 셀러·소상공인 재고·집기 직거래 장터 (베타)<br>
+    문의 <a href="mailto:quicko888@gmail.com">quicko888@gmail.com</a> · 개인정보처리방침 시행일 2026년 11월 30일 · © 2026 SellerBox
+  </div>
+</footer>
+</body>
+</html>

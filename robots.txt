@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://semisonic1988-ux.github.io/sellerbox/sitemap.xml

@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0E6A4E">
+<title>이용안내 · 셀러박스 SellerBox</title>
+<meta name="description" content="셀러박스 매물 접수 방법, 게시와 연락 흐름, 거래 방식과 수수료, 등록하면 빨리 팔리는 요령과 거래 전 확인 사항을 안내합니다.">
+<link rel="canonical" href="https://semisonic1988-ux.github.io/sellerbox/guide.html">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='8' fill='%230E6A4E'/%3E%3Cpath d='M15 6.9 22.6 11v8.1L15 23.2 7.4 19.1V11L15 6.9Z' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linejoin='round'/%3E%3Cpath d='M7.7 11.1 15 15.1l7.3-4M15 15.1v7.7' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+  @font-face{font-family:"Pretendard";font-weight:400;font-style:normal;font-display:swap;src:url("fonts/pretendard-400.woff2") format("woff2");}
+  @font-face{font-family:"Pretendard";font-weight:500;font-style:normal;font-display:swap;src:url("fonts/pretendard-500.woff2") format("woff2");}
+  @font-face{font-family:"Pretendard";font-weight:700;font-style:normal;font-display:swap;src:url("fonts/pretendard-700.woff2") format("woff2");}
+  @font-face{font-family:"Pretendard";font-weight:800;font-style:normal;font-display:swap;src:url("fonts/pretendard-800.woff2") format("woff2");}
+  :root{
+    --ink:#101C18; --ink2:#2E3C36; --muted:#6B7871; --faint:#9AA69F;
+    --line:#E3E3D8; --paper:#FAF8F2; --card:#fff; --green:#0E6A4E; --green-d:#0A5540; --mint:#E8F2EC;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+    font-size:15px; line-height:1.68; letter-spacing:-.011em; word-break:keep-all;
+  }
+  a{color:var(--green); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .top{position:sticky; top:0; z-index:50; background:rgba(250,248,242,.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--line)}
+  .top-inner{width:min(860px,100% - 40px); margin:0 auto; height:60px; display:flex; align-items:center; gap:10px}
+  .brand{display:flex; align-items:center; gap:9px; color:var(--ink); font-weight:800; font-size:18px; letter-spacing:-.04em}
+  .brand svg{width:28px; height:28px; flex:none}
+  .brand-tag{font-size:9.5px; font-weight:800; letter-spacing:.12em; color:var(--green); background:var(--mint); border-radius:4px; padding:2px 5px}
+  .top-nav{margin-left:auto; display:flex; gap:2px; flex-wrap:wrap}
+  .top-nav a{color:var(--ink2); font-size:13px; font-weight:600; padding:7px 10px; border-radius:8px}
+  .top-nav a:hover{background:#EFEDE2; text-decoration:none}
+  .top-nav a[aria-current="page"]{background:var(--mint); color:var(--green); font-weight:700}
+  .doc{width:min(860px,100% - 40px); margin:26px auto 56px}
+  .crumbs{font-size:12.5px; color:var(--faint); margin-bottom:10px}
+  .crumbs a{color:var(--faint)}
+  h1{margin:0 0 8px; font-size:clamp(22px,3.4vw,28px); letter-spacing:-.035em; line-height:1.32}
+  .lead{margin:0; font-size:14px; color:var(--ink2); max-width:64ch}
+  .meta{margin:8px 0 0; font-size:12px; color:var(--faint)}
+  .toc{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 18px; margin:18px 0 16px}
+  .toc b{display:block; font-size:11.5px; color:var(--faint); letter-spacing:.04em; margin-bottom:6px}
+  .toc ol{margin:0; padding-left:18px; columns:2; column-gap:26px; font-size:13px}
+  .toc li{margin:2px 0}
+  .body{background:var(--card); border:1px solid var(--line); border-radius:18px; padding:26px 28px 30px}
+  .body section + section{margin-top:26px; padding-top:24px; border-top:1px solid var(--line)}
+  .body h2{margin:0 0 10px; font-size:16.5px; letter-spacing:-.025em; scroll-margin-top:76px}
+  .body p{margin:0 0 10px; font-size:14px; color:var(--ink2); line-height:1.8}
+  .body ul,.body ol{margin:0 0 10px; padding-left:19px; font-size:14px; color:var(--ink2); line-height:1.8}
+  .body li{margin:4px 0}
+  .body b{color:var(--ink)}
+  .body table{width:100%; border-collapse:collapse; margin:8px 0 12px; font-size:13px}
+  .body th,.body td{border:1px solid var(--line); padding:9px 11px; text-align:left; vertical-align:top}
+  .body thead th{background:#F6F4EC; font-weight:700}
+  .body tbody th{background:#FBFAF5; font-weight:700; width:30%; white-space:nowrap}
+  .steps{display:grid; gap:12px; margin:6px 0 12px}
+  .step{display:flex; gap:12px; border:1px solid var(--line); border-radius:12px; padding:13px 15px; background:#FCFBF7}
+  .step .n{flex:none; width:26px; height:26px; border-radius:8px; background:var(--mint); color:var(--green); font-weight:800; font-size:13px; display:grid; place-items:center}
+  .step b{display:block; font-size:14px; margin-bottom:2px}
+  .step span{font-size:13px; color:var(--muted); line-height:1.65}
+  .box{background:#F3F8F4; border:1px solid #D8E7DE; border-radius:12px; padding:13px 16px; margin:12px 0}
+  .box p{margin:0; font-size:13.5px; color:#2C4A3E}
+  .warn{background:#FDF6EE; border:1px solid #F0DCC7; border-radius:12px; padding:13px 16px; margin:12px 0}
+  .warn p{margin:0; font-size:13.5px; color:#7A4418}
+  .doc-cta{display:flex; gap:10px; flex-wrap:wrap; margin-top:22px}
+  .btn{display:inline-flex; align-items:center; justify-content:center; height:44px; padding:0 18px; border-radius:10px; font-size:14px; font-weight:700; border:1px solid transparent}
+  .btn-green{background:var(--green); color:#fff}
+  .btn-green:hover{background:var(--green-d); text-decoration:none}
+  .btn-line{background:#fff; color:var(--ink); border-color:var(--line)}
+  .btn-line:hover{text-decoration:none; border-color:#CFCFC0}
+  footer{border-top:1px solid var(--line); background:#F6F4EC}
+  .foot{width:min(860px,100% - 40px); margin:0 auto; padding:22px 0 30px; font-size:12.5px; color:var(--muted); line-height:1.75}
+  .foot a{color:var(--muted); text-decoration:underline; text-underline-offset:2px}
+  .foot .links{display:flex; gap:14px; flex-wrap:wrap; margin-bottom:8px}
+  .foot .links a{text-decoration:none; color:var(--ink2); font-weight:600}
+  @media (max-width:640px){
+    .toc ol{columns:1}
+    .body{padding:20px 18px 24px; border-radius:14px}
+    .body tbody th{width:36%; white-space:normal}
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#0E6A4E"/><path d="M15 6.9 22.6 11v8.1L15 23.2 7.4 19.1V11L15 6.9Z" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/><path d="M7.7 11.1 15 15.1l7.3-4M15 15.1v7.7" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      셀러박스
+      <span class="brand-tag">BETA</span>
+    </a>
+    <nav class="top-nav" aria-label="문서 메뉴">
+      <a href="index.html">매물 보기</a>
+      <a href="guide.html" aria-current="page">이용안내</a>
+      <a href="privacy.html">개인정보처리방침</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc">
+  <p class="crumbs"><a href="index.html">셀러박스</a> · 이용안내</p>
+  <h1>이용안내</h1>
+  <p class="lead">셀러박스는 1인 셀러·소상공인의 남은 재고, 부자재, 매장 집기를 필요한 셀러에게 잇는 직거래 장터입니다. 지금은 매물을 모으는 <b>베타</b> 기간입니다.</p>
+  <p class="meta">최종 수정 2026년 11월 30일</p>
+
+  <nav class="toc" aria-label="목차">
+    <b>목차</b>
+    <ol>
+      <li><a href="#s1">매물 접수 방법</a></li>
+      <li><a href="#s2">접수 후 흐름</a></li>
+      <li><a href="#s3">거래 방식</a></li>
+      <li><a href="#s4">수수료</a></li>
+      <li><a href="#s5">빨리 팔리는 등록</a></li>
+      <li><a href="#s6">올릴 수 없는 매물</a></li>
+      <li><a href="#s7">거래 전 확인 사항</a></li>
+      <li><a href="#s8">문의</a></li>
+    </ol>
+  </nav>
+
+  <article class="body">
+    <section>
+      <h2 id="s1">1. 매물 접수 방법</h2>
+      <p>별도 회원가입 없이 접수 폼으로 받습니다. 사진 첨부를 위해 네이버 로그인이 필요합니다.</p>
+      <div class="steps">
+        <div class="step"><span class="n">1</span><div><b>사진 1~5장</b><span>전체샷 1장 + 구성·수량이 보이는 사진 1장이면 충분합니다. 흠집이나 오염은 그 부분도 함께 찍어 주세요.</span></div></div>
+        <div class="step"><span class="n">2</span><div><b>품목·수량·상태</b><span>수량은 숫자로, 상태는 새상품 / 단순 개봉·전시 / 중고 중에서 골라 주세요.</span></div></div>
+        <div class="step"><span class="n">3</span><div><b>희망 일괄 처분가</b><span>한 번에 넘길 때의 총액(원)을 적습니다. 사입가를 알고 있으면 상세 설명에 함께 적어 주세요.</span></div></div>
+        <div class="step"><span class="n">4</span><div><b>지역과 연락처</b><span>시·구까지만 적고, 연락은 휴대폰 번호나 카카오톡 오픈채팅 링크로 받습니다.</span></div></div>
+        <div class="step"><span class="n">5</span><div><b>동의 후 제출</b><span>개인정보 수집·이용과 매물 게시 동의를 확인하고 제출하면 접수됩니다.</span></div></div>
+      </div>
+    </section>
+
+    <section>
+      <h2 id="s2">2. 접수 후 흐름</h2>
+      <ul>
+        <li><b>확인 연락</b> — 접수 내용을 보고 1~2일 안에 남겨 주신 연락처로 연락드립니다. 조건이 애매하면 사진이나 수량을 더 여쭤볼 수 있습니다.</li>
+        <li><b>게시</b> — 매물로 올릴지 함께 정합니다. 게시할 때 연락처는 공개하지 않고, 상호·지역·품목·수량·희망가·상태·사진만 보입니다.</li>
+        <li><b>문의 전달</b> — 다른 셀러가 문의하면 그 내용을 전달드립니다. 거래 조건은 셀러끼리 직접 정합니다.</li>
+        <li><b>수정·내리기</b> — 수량이 줄거나 팔렸으면 언제든 알려 주세요. 게시 내용을 고치거나 바로 내리겠습니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 id="s3">3. 거래 방식</h2>
+      <p>가까우면 직거래, 멀면 전국 택배입니다. 접수할 때 희망 방식을 골라 주세요.</p>
+      <ul>
+        <li><b>직거래</b> — 수량이 많거나 부피가 큰 집기·선반·조명에 적합합니다. 수령 가능한 요일과 시간을 미리 정해 두면 빨리 성사됩니다.</li>
+        <li><b>택배</b> — 의류·부자재처럼 작고 가벼운 품목에 적합합니다. 착불 여부를 매물에 표시합니다.</li>
+      </ul>
+      <p>결제와 배송은 셀러와 구매자 사이에서 직접 이루어집니다. 셀러박스는 결제를 대신 받거나 보증하지 않습니다.</p>
+    </section>
+
+    <section>
+      <h2 id="s4">4. 수수료</h2>
+      <table>
+        <tbody>
+          <tr><th>매물 접수</th><td>무료</td></tr>
+          <tr><th>게시</th><td>무료</td></tr>
+          <tr><th>거래 성사 수수료</th><td>0원 (베타 기간)</td></tr>
+          <tr><th>매물 노출 광고</th><td>없음</td></tr>
+        </tbody>
+      </table>
+      <p>베타 기간이 끝나고 수수료를 받게 되면, 시행 전에 이 페이지와 사이트에 미리 알리고 동의를 받겠습니다.</p>
+    </section>
+
+    <section>
+      <h2 id="s5">5. 빨리 팔리는 등록</h2>
+      <ul>
+        <li>제목에 수량을 숫자로 — 예: <b>니트 42장 일괄</b>, <b>택배박스 450장 + 폴리백 800장</b></li>
+        <li>사입가를 함께 적기 — 할인 폭이 보이면 문의가 빨라집니다.</li>
+        <li>직거래 지역은 구 단위로, 차량이 필요한지 함께 적기.</li>
+        <li>부분 판매가 안 되면 "일괄만"이라고 분명히 쓰기.</li>
+        <li>오염·하자·사용감을 숨기지 않기 — 나중에 분쟁이 생기는 가장 흔한 이유입니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 id="s6">6. 올릴 수 없는 매물</h2>
+      <ul>
+        <li>위조품, 정품이 아닌 브랜드 제품, 상표권을 침해하는 재고</li>
+        <li>유통기한이 지났거나 임박한 식품·건강기능식품, 의약품</li>
+        <li>법령상 판매가 제한된 품목(주류, 담배, 화학·위험물 등)</li>
+        <li>남의 물건이거나 소유권 다툼이 있는 재고</li>
+      </ul>
+      <div class="warn"><p>이런 매물은 게시하지 않고 접수를 돌려드릴 수 있습니다. 브랜드 라벨·택 제거 여부처럼 분쟁 소지가 있는 부분은 접수할 때 꼭 적어 주세요.</p></div>
+    </section>
+
+    <section>
+      <h2 id="s7">7. 거래 전 확인 사항</h2>
+      <ul>
+        <li>사진은 보기 좋게 찍기보다 <b>있는 그대로</b>가 중요합니다. 수량은 세어 본 숫자로 적어 주세요.</li>
+        <li>직거래에서는 물건을 직접 확인한 뒤 거래를 확정하는 것을 권합니다.</li>
+        <li>선입금을 요구하는 상대는 거래를 피하세요. 셀러박스는 안전결제를 제공하지 않습니다.</li>
+        <li>사진에 얼굴, 명함, 차량 번호, 상세 주소가 찍히지 않게 확인해 주세요.</li>
+      </ul>
+      <div class="box"><p>셀러박스는 셀러와 구매자를 잇는 장소를 제공할 뿐, 거래의 당사자가 아닙니다. 물건의 상태, 배송, 환불 등 거래 내용은 거래한 셀러와 구매자 사이에서 정해집니다.</p></div>
+    </section>
+
+    <section>
+      <h2 id="s8">8. 문의</h2>
+      <p>접수, 게시, 내리기, 개인정보 관련 요청 모두 아래로 연락해 주세요.</p>
+      <ul>
+        <li>이메일: <a href="mailto:quicko888@gmail.com">quicko888@gmail.com</a></li>
+        <li>매물 접수·수정: 사이트의 <a href="https://form.naver.com/response/AuUL3Q3tOf0" target="_blank" rel="noopener">매물 접수 폼</a></li>
+      </ul>
+    </section>
+  </article>
+
+  <div class="doc-cta">
+    <a class="btn btn-green" href="https://form.naver.com/response/AuUL3Q3tOf0" target="_blank" rel="noopener">무료 매물 접수하기</a>
+    <a class="btn btn-line" href="index.html">매물 보기</a>
+  </div>
+</main>
+
+<footer>
+  <div class="foot">
+    <div class="links">
+      <a href="index.html">매물 보기</a>
+      <a href="guide.html">이용안내</a>
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="mailto:quicko888@gmail.com">문의하기</a>
+    </div>
+    셀러박스(SellerBox) · 1인 셀러·소상공인 재고·집기 직거래 장터 (베타)<br>
+    문의 <a href="mailto:quicko888@gmail.com">quicko888@gmail.com</a> · © 2026 SellerBox
+  </div>
+</footer>
+</body>
+</html>
