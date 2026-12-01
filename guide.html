@@ -68,6 +68,17 @@
   .warn{background:#FDF6EE; border:1px solid #F0DCC7; border-radius:12px; padding:13px 16px; margin:12px 0}
   .warn p{margin:0; font-size:13.5px; color:#7A4418}
   .doc-cta{display:flex; gap:10px; flex-wrap:wrap; margin-top:22px}
+  .alerts{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:12px 0}
+  .alert-a{display:flex; align-items:center; gap:11px; padding:13px 14px; background:#FCFBF7; border:1px solid var(--line); border-radius:12px; text-decoration:none; transition:border-color .15s, background .15s}
+  .alert-a:hover{text-decoration:none; border-color:#C9D9CE; background:#fff}
+  .alert-a .ico{width:34px; height:34px; border-radius:9px; display:grid; place-items:center; flex:none}
+  .alert-a .ico svg{display:block}
+  .ico-kakao{background:#FEE500; color:#3B1E1E}
+  .ico-tg{background:#229ED9; color:#fff}
+  .alert-a b{display:block; font-size:13.5px; font-weight:700; color:var(--ink); letter-spacing:-.02em}
+  .alert-a small{display:block; font-size:11.5px; color:var(--muted); margin-top:1px}
+  .alert-a .go{margin-left:auto; color:var(--faint); flex:none}
+  .alert-a:hover .go{color:var(--green)}
   .btn{display:inline-flex; align-items:center; justify-content:center; height:44px; padding:0 18px; border-radius:10px; font-size:14px; font-weight:700; border:1px solid transparent}
   .btn-green{background:var(--green); color:#fff}
   .btn-green:hover{background:var(--green-d); text-decoration:none}
@@ -80,6 +91,7 @@
   .foot .links a{text-decoration:none; color:var(--ink2); font-weight:600}
   @media (max-width:640px){
     .toc ol{columns:1}
+    .alerts{grid-template-columns:1fr}
     .body{padding:20px 18px 24px; border-radius:14px}
     .body tbody th{width:36%; white-space:normal}
   }
@@ -105,7 +117,7 @@
   <p class="crumbs"><a href="index.html">셀러박스</a> · 이용안내</p>
   <h1>이용안내</h1>
   <p class="lead">셀러박스는 1인 셀러·소상공인의 남은 재고, 부자재, 매장 집기를 필요한 셀러에게 잇는 직거래 장터입니다. 지금은 매물을 모으는 <b>베타</b> 기간입니다.</p>
-  <p class="meta">최종 수정 2026년 11월 30일</p>
+  <p class="meta">최종 수정 2026년 12월 1일</p>
 
   <nav class="toc" aria-label="목차">
     <b>목차</b>
@@ -113,11 +125,12 @@
       <li><a href="#s1">매물 접수 방법</a></li>
       <li><a href="#s2">접수 후 흐름</a></li>
       <li><a href="#s3">거래 방식</a></li>
-      <li><a href="#s4">수수료</a></li>
-      <li><a href="#s5">빨리 팔리는 등록</a></li>
-      <li><a href="#s6">올릴 수 없는 매물</a></li>
-      <li><a href="#s7">거래 전 확인 사항</a></li>
-      <li><a href="#s8">문의</a></li>
+      <li><a href="#s4">새 매물 알림</a></li>
+      <li><a href="#s5">수수료</a></li>
+      <li><a href="#s6">빨리 팔리는 등록</a></li>
+      <li><a href="#s7">올릴 수 없는 매물</a></li>
+      <li><a href="#s8">거래 전 확인 사항</a></li>
+      <li><a href="#s9">문의</a></li>
     </ol>
   </nav>
 
@@ -155,7 +168,25 @@
     </section>
 
     <section>
-      <h2 id="s4">4. 수수료</h2>
+      <h2 id="s4">4. 새 매물 알림</h2>
+      <p>새 매물이 게시되면 <b>카카오톡 오픈채팅방</b>과 <b>텔레그램 채널</b>에 같은 내용으로 올립니다. 사이트를 자주 들르지 않아도 새 매물을 먼저 볼 수 있고, 참여와 구독은 무료입니다.</p>
+      <div class="alerts">
+        <a class="alert-a" href="https://open.kakao.com/o/gx45RtZi" target="_blank" rel="noopener">
+          <span class="ico ico-kakao" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8c-5.2 0-9.4 3.3-9.4 7.4 0 2.6 1.7 4.9 4.3 6.3l-.9 3.2c-.1.4.3.7.7.5l3.7-2.4c.5.1 1 .1 1.6.1 5.2 0 9.4-3.3 9.4-7.4S17.2 2.8 12 2.8Z"/></svg></span>
+          <span><b>카카오톡 오픈채팅방</b><small>open.kakao.com/o/gx45RtZi</small></span>
+          <svg class="go" width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.2M8.6 3.8 12.8 8l-4.2 4.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="alert-a" href="https://t.me/sellerboxkr" target="_blank" rel="noopener">
+          <span class="ico ico-tg" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M9.04 15.51 8.7 20.1c.4 0 .6-.17.8-.37l1.93-1.85 4 2.93c.73.4 1.26.19 1.46-.68L19.7 6.2c.24-1.06-.38-1.48-1.1-1.21L4.5 10.18c-1.03.4-1.02.97-.19 1.23l3.6 1.13 8.34-5.26c.4-.25.75-.11.46.14l-6.67 6.09Z"/></svg></span>
+          <span><b>텔레그램 채널</b><small>t.me/sellerboxkr</small></span>
+          <svg class="go" width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.2M8.6 3.8 12.8 8l-4.2 4.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+      <p>알림방은 새 매물 공지를 위한 곳입니다. 거래 문의와 조건 협의는 매물을 올린 셀러와 직접 해 주세요.</p>
+    </section>
+
+    <section>
+      <h2 id="s5">5. 수수료</h2>
       <table>
         <tbody>
           <tr><th>매물 접수</th><td>무료</td></tr>
@@ -168,7 +199,7 @@
     </section>
 
     <section>
-      <h2 id="s5">5. 빨리 팔리는 등록</h2>
+      <h2 id="s6">6. 빨리 팔리는 등록</h2>
       <ul>
         <li>제목에 수량을 숫자로 — 예: <b>니트 42장 일괄</b>, <b>택배박스 450장 + 폴리백 800장</b></li>
         <li>사입가를 함께 적기 — 할인 폭이 보이면 문의가 빨라집니다.</li>
@@ -179,7 +210,7 @@
     </section>
 
     <section>
-      <h2 id="s6">6. 올릴 수 없는 매물</h2>
+      <h2 id="s7">7. 올릴 수 없는 매물</h2>
       <ul>
         <li>위조품, 정품이 아닌 브랜드 제품, 상표권을 침해하는 재고</li>
         <li>유통기한이 지났거나 임박한 식품·건강기능식품, 의약품</li>
@@ -190,7 +221,7 @@
     </section>
 
     <section>
-      <h2 id="s7">7. 거래 전 확인 사항</h2>
+      <h2 id="s8">8. 거래 전 확인 사항</h2>
       <ul>
         <li>사진은 보기 좋게 찍기보다 <b>있는 그대로</b>가 중요합니다. 수량은 세어 본 숫자로 적어 주세요.</li>
         <li>직거래에서는 물건을 직접 확인한 뒤 거래를 확정하는 것을 권합니다.</li>
@@ -201,7 +232,7 @@
     </section>
 
     <section>
-      <h2 id="s8">8. 문의</h2>
+      <h2 id="s9">9. 문의</h2>
       <p>접수, 게시, 내리기, 개인정보 관련 요청 모두 아래로 연락해 주세요.</p>
       <ul>
         <li>이메일: <a href="mailto:quicko888@gmail.com">quicko888@gmail.com</a></li>
@@ -220,6 +251,8 @@
   <div class="foot">
     <div class="links">
       <a href="index.html">매물 보기</a>
+      <a href="https://open.kakao.com/o/gx45RtZi" target="_blank" rel="noopener">카톡 알림방</a>
+      <a href="https://t.me/sellerboxkr" target="_blank" rel="noopener">텔레그램 채널</a>
       <a href="guide.html">이용안내</a>
       <a href="privacy.html">개인정보처리방침</a>
       <a href="mailto:quicko888@gmail.com">문의하기</a>
