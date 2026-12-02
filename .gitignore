@@ -9,3 +9,7 @@ make_og.py
 deploy.sh
 README_workspace.md
 live_verify.py
+.og_tmp/
+assets_showroom/
+qa_showroom.py
+make_og_showroom.py
