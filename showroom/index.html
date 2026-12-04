@@ -14,7 +14,7 @@
 </script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='8' fill='%230E6A4E'/%3E%3Cpath d='M15 6.9 22.6 11v8.1L15 23.2 7.4 19.1V11L15 6.9Z' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linejoin='round'/%3E%3Cpath d='M7.7 11.1 15 15.1l7.3-4M15 15.1v7.7' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E">
 <title>셀러 쇼룸 — 스토어 링크만으로 무료 홍보 콘텐츠 | 셀러박스</title>
-<meta name="description" content="스토어·제품 링크와 한 줄 소개만 보내면 검색·AI 노출에 맞춘 소개 글과 카드뉴스·쇼츠 1편을 무료로 만들어 드립니다. 셀러박스 셀러 쇼룸에서 만나보세요.">
+<meta name="description" content="스토어·제품 링크와 한 줄 소개만 보내면 소개 글과 카드뉴스·쇼츠 1편을 무료로 만들어 드립니다. 자사 제품·커피 쿠폰을 경품으로 걸면 한푼줍줍 이벤트 채널 노출까지 0원으로 함께 진행합니다.">
 <link rel="canonical" href="https://sellerboxkr.xyz/showroom/">
 <meta property="og:url" content="https://sellerboxkr.xyz/showroom/">
 <meta property="og:site_name" content="셀러박스 SellerBox">
@@ -36,7 +36,8 @@
     {"@type":"Question","name":"정말 무료인가요?","acceptedAnswer":{"@type":"Answer","text":"소개 글 1편과 카드뉴스·쇼츠 1편까지는 무료입니다. 스토어 초기 세팅, 상품 대량 등록, 상세페이지 개선 같은 작업은 크몽 용랩스의 유료 서비스로 안내합니다."}},
     {"@type":"Question","name":"어떤 스토어든 신청할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"스마트스토어, 자사몰, 크리에이터샵, 오픈마켓 모두 가능합니다. 다만 의약품·건강기능식품처럼 표시광고 규제가 강한 품목은 소개 글 제작이 어렵습니다."}},
     {"@type":"Question","name":"만든 콘텐츠는 어디에 올라가나요?","acceptedAnswer":{"@type":"Answer","text":"sellerboxkr.xyz/showroom/ 안의 셀러 쇼룸에 게시되고, 링크를 자유롭게 공유하실 수 있습니다. 게시한 쇼룸은 삭제 요청 전까지 유지됩니다."}},
-    {"@type":"Question","name":"제작 기간과 수정은 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"접수 후 영업일 2~3일 안에 초안을 보내드리고, 게시 전 1회까지 수정할 수 있습니다."}}
+    {"@type":"Question","name":"제작 기간과 수정은 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"접수 후 영업일 2~3일 안에 초안을 보내드리고, 게시 전 1회까지 수정할 수 있습니다."}},
+    {"@type":"Question","name":"이벤트 부스팅도 함께 신청할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네, 선택 옵션입니다. 자사 제품 1~2개나 커피 쿠폰 소량을 경품으로 준비하시면 텔레그램 @eventhanpun과 hanpun.xyz에 인스타 이벤트를 함께 올려 드립니다. 제작·게시는 0원이고 경품만 브랜드에서 부담합니다. 참여 규모는 보장하지 않습니다."}}
   ]
 }
 </script>
@@ -284,6 +285,50 @@
   .fee b{font-size:14.5px; font-weight:800; letter-spacing:-.02em}
   .fee b.free{color:var(--green)}
 
+  /* boost (한푼줍줍 이벤트 부스팅) */
+  .boost{display:grid; grid-template-columns:1.04fr .96fr; gap:16px; align-items:stretch}
+  .boost-card{
+    position:relative; display:flex; flex-direction:column; gap:12px;
+    background:#fff; border:1px solid var(--line); border-radius:16px; padding:26px 26px 24px;
+    box-shadow:var(--shadow-sm);
+  }
+  .boost-opt{
+    display:inline-flex; align-items:center; gap:7px; align-self:flex-start;
+    background:var(--mint); border:1px solid #CFE5D8; color:var(--green);
+    border-radius:999px; padding:5px 11px; font-size:11.5px; font-weight:800;
+  }
+  .boost-opt i{width:6px; height:6px; border-radius:50%; background:var(--green); display:block; flex:none}
+  .boost-card h3{font-size:20px; font-weight:800; letter-spacing:-.04em; line-height:1.38}
+  .boost-card > p{font-size:13.5px; line-height:1.78; color:var(--ink2)}
+  .boost-card > p b{color:var(--ink); font-weight:700}
+  .boost-price{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-top:auto; padding-top:15px; border-top:1px dashed #DDDBCB}
+  .boost-price b{font-size:26px; font-weight:800; letter-spacing:-.045em; color:var(--green); line-height:1.1}
+  .boost-price span{font-size:12.5px; color:var(--muted)}
+  .boost-side{
+    display:flex; flex-direction:column; gap:12px;
+    background:linear-gradient(160deg,#FFFDF7 0%, #F4F9F4 100%);
+    border:1px solid var(--line); border-radius:16px; padding:24px 24px 22px;
+  }
+  .boost-side-t{font-size:11.5px; font-weight:800; letter-spacing:.12em; color:var(--green); text-transform:uppercase}
+  .boost-side .need-list{gap:12px}
+  .boost-note{
+    display:flex; gap:11px; align-items:flex-start; margin-top:16px;
+    background:var(--amber-s); border:1px solid #F0DCC7; border-radius:12px;
+    padding:13px 16px; color:#7A4418; font-size:12.5px; line-height:1.65;
+  }
+  .boost-note svg{flex:none; margin-top:2px; color:#A9682A}
+  .boost-note b{color:#8A4A12; font-weight:700}
+  .hero-opt{margin-top:16px}
+  .hero-opt a{
+    display:inline-flex; align-items:center; gap:8px; flex-wrap:wrap;
+    background:#fff; border:1px solid var(--line); border-radius:999px; padding:7px 13px 7px 8px;
+    font-size:12.5px; font-weight:600; color:var(--ink2); box-shadow:0 1px 0 rgba(16,28,24,.03);
+    transition:border-color .15s ease, color .15s ease;
+  }
+  .hero-opt a:hover{border-color:#CFE5D8; color:var(--ink)}
+  .hero-opt .tag{background:var(--mint); color:var(--green); border-radius:5px; padding:2px 7px; font-size:10.5px; font-weight:800; letter-spacing:.04em}
+  .hero-opt b{color:var(--green); font-weight:800}
+
   /* samples */
   .sample-note{
     display:flex; gap:11px; align-items:flex-start;
@@ -511,6 +556,7 @@
   @media (max-width:1080px){
     .values{grid-template-columns:1fr 1fr}
     .rooms{grid-template-columns:1fr 1fr}
+    .boost{grid-template-columns:1fr}
     .banner{grid-template-columns:1fr; gap:22px; padding:30px 32px}
     .apply{grid-template-columns:1fr}
     .sec-head p{display:none}
@@ -545,6 +591,8 @@
     .proof b{font-size:16.5px}
     .proof span{font-size:11px}
     .values{grid-template-columns:1fr}
+    .boost-card,.boost-side{padding:20px 18px}
+    .boost-card h3{font-size:18px}
     .rooms{grid-template-columns:1fr; gap:14px}
     .room-title b{font-size:16px}
     .banner{padding:24px 20px; border-radius:16px}
@@ -595,6 +643,7 @@
     <nav class="nav-links" aria-label="쇼룸 메뉴">
       <a class="nav-link" href="#what">쇼룸이란</a>
       <a class="nav-link" href="#how">작동 방식</a>
+      <a class="nav-link" href="#boost">이벤트 부스팅</a>
       <a class="nav-link" href="#samples">샘플 쇼룸</a>
       <a class="nav-link" href="#apply">신청 안내</a>
       <a class="nav-link" href="#faq">자주 묻는 질문</a>
@@ -621,6 +670,8 @@
           </a>
           <a class="btn btn-line" href="#samples">샘플 쇼룸 보기</a>
         </div>
+        <p class="hero-opt"><a href="#boost"><span class="tag">옵션</span>한푼줍줍 이벤트 부스팅 — 자사 제품·커피 쿠폰 경품이면 <b>0원</b>
+          <svg width="12" height="12" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.2M8.6 3.8 12.8 8l-4.2 4.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
         <p class="hero-micro">
           <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 4.6v4l2.4 1.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
           접수 3분 <span class="sep">·</span> 제작 영업일 2~3일 <span class="sep">·</span> 수정 1회 무료 <span class="sep">·</span> 비용 0원
@@ -750,6 +801,40 @@
         <div class="fee"><span>게시 기간</span><b>영구 (요청 시 내림)</b></div>
       </div>
     </div>
+  </section>
+
+  <!-- BOOST (한푼줍줍 이벤트 부스팅) -->
+  <section class="sec wrap" id="boost" aria-labelledby="boostTitle">
+    <div class="sec-head">
+      <div>
+        <p class="kicker">OPTION · EVENT BOOSTING</p>
+        <h2 id="boostTitle">한푼줍줍 이벤트 부스팅,<br>같이 걸어 드릴 수 있습니다</h2>
+      </div>
+      <p>브랜드가 경품만 준비하시면, 쇼룸 콘텐츠와 함께 이벤트 채널에 노출해 초기 인스타 반응을 모읍니다. 원하실 때만 고르는 선택 옵션입니다.</p>
+    </div>
+    <div class="boost">
+      <div class="boost-card">
+        <span class="boost-opt"><i aria-hidden="true"></i>옵션 · 한푼줍줍 연동 이벤트 부스팅</span>
+        <h3>자사 제품 1~2개나 커피 쿠폰 소량이면 시작할 수 있습니다</h3>
+        <p>소개 글·카드뉴스 제작에 더해, 브랜드가 준비한 경품으로 <b>인스타 이벤트</b>를 열고 <b>텔레그램 채널 @eventhanpun</b>과 <b>이벤트 모음 페이지 hanpun.xyz</b>에 함께 올려 드립니다. 팔로우·좋아요·댓글 참여형으로 안내해, 쇼룸을 처음 여는 계정에도 반응이 붙을 수 있게 합니다. 실제로 함께 올린 인스타 이벤트에서 팔로우·좋아요·댓글 참여가 빠르게 들어온 사례가 있습니다.</p>
+        <div class="boost-price">
+          <b>0원</b>
+          <span>제작·게시 0원 · 경품만 브랜드 부담</span>
+        </div>
+      </div>
+      <div class="boost-side">
+        <p class="boost-side-t">이렇게 진행합니다</p>
+        <ul class="need-list">
+          <li class="need"><span class="n">1</span><div><b>경품만 준비</b><br><span>자사 제품 1~2개 또는 커피 쿠폰 소량이면 충분합니다. 제작·게시 비용은 받지 않습니다.</span></div></li>
+          <li class="need"><span class="n">2</span><div><b>두 곳에 함께 노출</b><br><span>텔레그램 <b>@eventhanpun</b>과 <b>hanpun.xyz</b> 이벤트 목록에 소개 글·카드뉴스와 함께 올립니다.</span></div></li>
+          <li class="need"><span class="n">3</span><div><b>참여 조건은 함께 정리</b><br><span>인스타 팔로우·좋아요·댓글 중 무엇을 받을지, 이벤트 기간과 당첨 안내를 브랜드와 맞춰 진행합니다.</span></div></li>
+        </ul>
+      </div>
+    </div>
+    <p class="boost-note">
+      <svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 9v4.4M10 6.2v.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <span><b>참여 규모는 경품과 이벤트 조건에 따라 달라집니다.</b> 팔로워 수·매출을 보장하지 않으며, 당첨자 발표와 경품 발송은 브랜드에서 직접 진행합니다. 신청 폼에서 '한푼줍줍 이벤트 연동'을 고르시면 함께 안내드립니다.</span>
+    </p>
   </section>
 
   <!-- SAMPLES -->
@@ -884,7 +969,7 @@
       <div class="apply-side">
         <span class="status is-open"><i aria-hidden="true"></i>신청 접수 중</span>
         <h3>로그인 없이 3분이면 접수됩니다</h3>
-        <p>아래 버튼을 누르면 <b>무료 홍보 신청 폼</b>이 열립니다. 브랜드명·스토어 링크·한 줄 소개와 대표 이미지(선택)를 남겨 주시면, 접수 순서대로 초안을 만들어 보내드립니다.</p>
+        <p>아래 버튼을 누르면 <b>무료 홍보 신청 폼</b>이 열립니다. 브랜드명·스토어 링크·한 줄 소개와 대표 이미지(선택)를 남겨 주시면, 접수 순서대로 초안을 만들어 보내드립니다. <a href="#boost">이벤트 부스팅</a>을 함께 원하시면 폼의 선택 항목에서 골라 주세요.</p>
         <div class="apply-actions">
           <a class="btn btn-green" href="https://docs.google.com/forms/d/e/1FAIpQLScHoQBVf8MzGRKm7-MwjzFGlEh8GFalL0vFHJ14NJFBan2IPg/viewform" target="_blank" rel="noopener">무료 홍보 신청하기
             <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.6h6.4V10M12 4 4.2 11.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -924,6 +1009,10 @@
           <div class="a">네, 쇼룸 카드에서 스토어로 바로 이동합니다. 링크 노출을 원하지 않으시면 소개 글만 게시하고 링크는 빼드립니다.</div>
         </details>
         <details class="q">
+          <summary>이벤트 부스팅도 함께 신청할 수 있나요?</summary>
+          <div class="a">네, 선택 옵션입니다. <b>자사 제품 1~2개나 커피 쿠폰 소량</b>을 경품으로 준비해 주시면, 소개 글·카드뉴스와 함께 텔레그램 채널 @eventhanpun과 hanpun.xyz에 인스타 이벤트를 올려 팔로우·좋아요·댓글 참여를 모읍니다. 제작·게시는 0원이고 경품만 브랜드에서 부담합니다. 참여 규모는 경품과 조건에 따라 달라지며 보장하지 않고, 경품 발송은 브랜드에서 직접 진행합니다.</div>
+        </details>
+        <details class="q">
           <summary>제작 기간과 수정은 어떻게 되나요?</summary>
           <div class="a">접수 후 <b>영업일 2~3일</b> 안에 초안을 보내드립니다. 게시 전 <b>1회까지 수정</b>할 수 있고, 그 뒤 추가 수정은 크몽 대행으로 진행합니다.</div>
         </details>
@@ -956,7 +1045,7 @@
         <a href="mailto:quicko888@gmail.com">문의하기</a>
       </nav>
     </div>
-    <p class="disclaimer">셀러 쇼룸은 <b>시범 운영</b> 중이며, 무료 홍보 신청은 구글 폼으로 접수받습니다. 페이지에 표시된 샘플 쇼룸 3곳 중 1·2번은 실제 운영 중인 스토어를 예시로 구성한 것이고 3번은 가상의 브랜드이며, 사진·문구는 화면 예시로 각 스토어의 공식 자료가 아닙니다. 제작 기간·수정 횟수 등은 시범 운영 기준으로, 정식 오픈 시 조정될 수 있습니다.</p>
+    <p class="disclaimer">셀러 쇼룸은 <b>시범 운영</b> 중이며, 무료 홍보 신청은 구글 폼으로 접수받습니다. 페이지에 표시된 샘플 쇼룸 3곳 중 1·2번은 실제 운영 중인 스토어를 예시로 구성한 것이고 3번은 가상의 브랜드이며, 사진·문구는 화면 예시로 각 스토어의 공식 자료가 아닙니다. 제작 기간·수정 횟수 등은 시범 운영 기준으로, 정식 오픈 시 조정될 수 있습니다. 이벤트 부스팅은 선택 옵션이며, 참여 규모나 팔로워 증가를 보장하지 않습니다.</p>
     <div class="foot-bottom">
       <span>© 2026 SellerBox. All rights reserved.</span>
       <span>운영 셀러박스 · 문의 <a href="mailto:quicko888@gmail.com">quicko888@gmail.com</a></span>
